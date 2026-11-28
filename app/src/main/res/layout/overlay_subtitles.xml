@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="28dp">
+
+    <!-- Top Left Instruction / Objective Zone -->
+    <TextView
+        android:id="@+id/tvTopLeftOverlay"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="top|start"
+        android:background="#CC0F141C"
+        android:maxWidth="460dp"
+        android:paddingHorizontal="14dp"
+        android:paddingVertical="8dp"
+        android:shadowColor="#000000"
+        android:shadowDx="2"
+        android:shadowDy="2"
+        android:shadowRadius="4"
+        android:textColor="#EAB308"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        android:visibility="gone" />
+
+    <!-- Center Menu / Inventory Translation Card -->
+    <TextView
+        android:id="@+id/tvMenuOverlay"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center"
+        android:background="#E60F141C"
+        android:maxWidth="780dp"
+        android:padding="20dp"
+        android:textColor="#F8FAFC"
+        android:textSize="20sp"
+        android:visibility="gone" />
+
+    <!-- Bottom Main Dialogue Subtitle -->
+    <TextView
+        android:id="@+id/tvBottomSubtitle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="bottom|center_horizontal"
+        android:layout_marginBottom="24dp"
+        android:background="#CC000000"
+        android:gravity="center"
+        android:maxWidth="920dp"
+        android:paddingHorizontal="22dp"
+        android:paddingVertical="10dp"
+        android:shadowColor="#000000"
+        android:shadowDx="2"
+        android:shadowDy="2"
+        android:shadowRadius="5"
+        android:textColor="#FFFFFF"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:visibility="gone" />
+
+</FrameLayout>
